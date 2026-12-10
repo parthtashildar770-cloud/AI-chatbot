@@ -1,0 +1,17 @@
+{
+  "9470df86-00c1-4a44-ba89-e9af1cc5662b": {
+    "owner": "c103589d-2ed5-4669-90aa-82e1fba6a459",
+    "title": "How do I open a savings account?",
+    "created": "2026-12-10T12:08:33",
+    "messages": [
+      {
+        "role": "user",
+        "content": "How do I open a savings account?"
+      },
+      {
+        "role": "assistant",
+        "content": "**How to Open a Savings Account in India**\n\n1. **Choose a bank** – Compare interest rates, fees, digital features and branch/ATM network.  \n2. **Gather KYC documents** –  \n   * **Proof of Identity** (Aadhaar, PAN, passport, voter ID)  \n   * **Proof of Address** (Aadhaar, utility bill, rent agreement, passport)  \n   * **Passport‑size photo** (usually 2)  \n3. **Visit the branch or go online** –  \n   * **In‑person:** Fill the account opening form, submit documents, and provide a **initial deposit** (often ₹500‑₹1,000).  \n   * **Online:** Use the bank’s website/app, upload scanned documents, and fund the account via UPI, NEFT/IMPS, or cash deposit at a nearby branch/ATM.  \n4. **Complete verification** – The bank may verify your Aadhaar/OTP and may ask for a brief interview.  \n5. **Receive account details** – You’ll get a **account number, IFSC code, debit card, and net‑banking/UPI credentials** (usually within a few days).  \n6. **Activate services** – Set your PIN, enable mobile/Internet banking, and link your UPI ID if desired.\n\n*Tip:* Ask the bank about **minimum balance requirements** and any **monthly fees** to avoid penalties.\n\n**General information only, not financial advice.**"
+      }
+    ]
+  }
+}
